@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class Main {
     static void main() {
-        Person p = new Person("");
+        Person p = new Person();
         System.out.println(p.toString());
         p.name = "Barak";
         p.lastName = "Sharabi";
@@ -62,6 +62,9 @@ class Person {
     }
 
     public void func(Person other){
+
+    }
+    public void func(int a){
 
     }
 
